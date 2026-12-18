@@ -241,6 +241,6 @@ Never commit:
 
 Use `.env.example` as a configuration template.
 
-## License
+## Disclamer
 
-Add an appropriate license before distributing this project publicly.
+This is testing based project, Updated and fully working project will come soon..!
