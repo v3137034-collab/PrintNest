@@ -243,4 +243,4 @@ Use `.env.example` as a configuration template.
 
 ## Disclamer
 
-This is testing based project, Updated and fully working project will come soon..!
+This is a testing based and under development project, Updated and fully working project will come soon..!
